@@ -37,6 +37,8 @@
   #timer{position:absolute;top:86px;width:100%;text-align:center;font-size:2rem;font-weight:900;z-index:5;pointer-events:none;text-shadow:0 3px 15px #000}
   #msg{position:absolute;top:36%;width:100%;text-align:center;font-size:clamp(1.8rem,6vw,3.6rem);font-weight:900;z-index:6;pointer-events:none;text-shadow:0 4px 30px #000;transition:opacity .3s}
   #hint{position:absolute;bottom:8px;width:100%;text-align:center;z-index:5;opacity:.6;font-size:.72rem;pointer-events:none}
+  #credit{position:absolute;right:14px;bottom:10px;z-index:7;font-size:.8rem;font-weight:700;letter-spacing:1px;color:#ffb703;opacity:.85;pointer-events:none;text-shadow:0 2px 10px #000}
+  #menu .credit-menu{margin-top:4px;font-size:.85rem;font-weight:700;letter-spacing:1px;color:#ffb703;opacity:.9}
 </style>
 </head>
 <body>
@@ -46,10 +48,12 @@
   <div id="timer"></div>
   <div id="msg"></div>
   <div id="hint">Run from IT! Touch = TAG! • P1 <kbd>A</kbd><kbd>D</kbd><kbd>W</kbd>+<kbd>Q</kbd> dash • P2 <kbd>◀▶▲</kbd>+<kbd>,</kbd> shield • P3 <kbd>F</kbd><kbd>H</kbd><kbd>T</kbd>+<kbd>Y</kbd> leap • P4 <kbd>J</kbd><kbd>L</kbd><kbd>I</kbd>+<kbd>U</kbd> blast • <kbd>P</kbd> pause</div>
+  <div id="credit">Made by Aashish Adhikari</div>
 
   <div id="menu" class="screen">
     <h1>🏃 GRAVITY TAG</h1>
     <div class="sub">Classic <b>TAG with gravity!</b> One player is <b style="color:#ff4d6d">IT 🔴</b> — touch someone to tag them. <b>Whoever is IT when the timer hits 0 LOSES!</b> Pass the tag fast... or be caught at the buzzer 😱 Falling in the <b>pit</b> makes <b>YOU it</b>!</div>
+    <div class="credit-menu">👨‍💻 Made by Aashish Adhikari</div>
     <div class="opt-label">How many players?</div>
     <div class="row" id="playerBtns">
       <button class="pick" data-p="2">👥 2</button>
@@ -80,6 +84,7 @@
   <div id="over" class="screen hidden">
     <h1 id="winText">🏆 P1 WINS!</h1>
     <div class="sub" id="winSub"></div>
+    <div class="credit-menu">👨‍💻 Made by Aashish Adhikari</div>
     <div class="row">
       <button id="againBtn" class="pick active">🔁 Play Again</button>
       <button id="menuBtn" class="pick">🏠 Menu</button>
